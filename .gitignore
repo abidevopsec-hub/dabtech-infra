@@ -1,0 +1,33 @@
+# Downloaded Terraform providers and local metadata
+.terraform/
+
+# Terraform state and backups
+*.tfstate
+*.tfstate.*
+
+# Saved Terraform plans
+tfplan
+*.tfplan
+
+# Crash logs
+crash.log
+
+# Override files (local-only config)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variables files with secrets (adjust as needed)
+*.tfvars
+*.tfvars.json
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
